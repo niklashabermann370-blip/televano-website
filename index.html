@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Televano – der KI-Telefonassistent für Salons</title>
+  <meta name="description" content="Televano nimmt Anrufe an, wenn Sie gerade beim Kunden sind: freundlich, auf Deutsch, rund um die Uhr. Termine landen direkt im Kalender.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script>try { const t = localStorage.getItem('site:theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#top"><img src="logo.svg" alt="">Televano</a>
+      <nav class="nav-links" aria-label="Seite">
+        <a href="#so-gehts">So geht's</a>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#preise">Preise</a>
+        <a href="#fragen">Fragen</a>
+        <button class="icon-btn" id="theme" type="button" aria-label="Hell oder dunkel"></button>
+        <a class="btn btn-primary btn-sm" href="#kontakt">Kostenlos testen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pilot-badge">Neu in Franken · die ersten Salons testen kostenlos</span>
+          <h1>Ihr Telefon nimmt ab.<br><em>Sie schneiden weiter.</em></h1>
+          <p class="lead">Televano ist Ihr digitaler Rezeptionist: Er geht ans Telefon, wenn Sie beim Kunden sind, beantwortet Fragen und trägt Termine direkt in Ihren Kalender ein. Freundlich, auf Deutsch, rund um die Uhr.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#kontakt">2 Monate kostenlos testen</a>
+            <a class="btn btn-ghost" href="#so-gehts">So funktioniert's</a>
+          </div>
+          <div class="proof"><span>Ihre Nummer bleibt</span><span>monatlich kündbar</span><span>keine Tonaufnahme</span></div>
+        </div>
+        <div class="phone" aria-label="Beispielgespräch">
+          <div class="phone-screen">
+            <div class="call-head">
+              <img src="logo.svg" alt="">
+              <div><strong>Salon Muster</strong><small>Beispielgespräch</small></div>
+              <span class="live-dot"><i></i>live</span>
+            </div>
+            <div class="msgs" id="chat" aria-live="off"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kennen Sie das?</span>
+          <h2>Das Telefon klingelt immer dann, wenn Sie gerade keine Hand frei haben.</h2>
+        </div>
+        <div class="pain">
+          <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+            <h3>Mitten im Schnitt</h3><p>Schere weglegen, Handschuhe aus, zum Tresen. Der Kunde im Stuhl wartet, und der Anrufer hat oft schon aufgelegt.</p></div>
+          <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/><path d="m16 2 6 6M22 2l-6 6"/></svg></div>
+            <h3>Verpasste Anrufe</h3><p>Wer nicht durchkommt, ruft beim nächsten Salon an. Jeder verpasste Anruf kann ein verlorener Termin sein.</p></div>
+          <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <h3>Nach Feierabend</h3><p>Viele wollen abends oder am Sonntag buchen. Dann ist niemand da, Televano schon.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="so-gehts">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">In 3 Schritten</span>
+          <h2>Einrichten in einem Tag, ohne neue Nummer.</h2>
+          <p class="muted">Wir richten alles für Sie ein: Leistungen, Preise, Öffnungszeiten, Ihr Team.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Rufumleitung einschalten</h3><p>Wenn Sie nach 20 Sekunden nicht abnehmen oder besetzt ist, geht der Anruf an Televano. Das dauert 2 Minuten, wir zeigen es Ihnen.</p></div>
+          <div class="step reveal"><h3>Televano nimmt ab</h3><p>Er sagt ehrlich, dass er eine KI ist, und hilft dann: Termin, Öffnungszeiten, Preise, Rückrufbitte.</p></div>
+          <div class="step reveal"><h3>Der Termin steht im Kalender</h3><p>Sofort, ohne Doppelbuchung. Am Empfang erscheint ein Hinweis mit Ton, Ihr Team sieht es auf dem Handy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="funktionen">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Funktionen</span>
+          <h2>Mehr als ein Anrufbeantworter.</h2>
+        </div>
+        <div class="features">
+          <div class="card reveal"><div class="ico">📅</div><h3>Bucht, verschiebt, sagt ab</h3><p>Direkt im Kalender, nur zu wirklich freien Zeiten. Auch mit Wunsch-Mitarbeiter.</p></div>
+          <div class="card reveal"><div class="ico">💬</div><h3>Klingt menschlich</h3><p>Natürliche Stimme, kurze Sätze, versteht auch „passt so“. Erkennt Stammkunden an der Nummer.</p></div>
+          <div class="card reveal"><div class="ico">🔔</div><h3>Ruft Ihr Team, wenn nötig</h3><p>Will jemand einen Menschen sprechen, gibt es ein Pop-up mit Piepton oder eine Rückrufbitte.</p></div>
+          <div class="card reveal"><div class="ico">🤒</div><h3>Ausfall im Team</h3><p>Jemand ist krank? Termine werden auf Kollegen umgebucht oder abgesagt, Kunden werden informiert.</p></div>
+          <div class="card reveal"><div class="ico">📱</div><h3>Team-App fürs Handy</h3><p>Ihre Mitarbeiter sehen ihre Termine auf iPhone und Android. Bearbeiten können nur Sie.</p></div>
+          <div class="card reveal"><div class="ico">✉️</div><h3>Bestätigung per E-Mail</h3><p>Kunden bekommen Datum und Uhrzeit schriftlich.<span class="soon">SMS bald</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Preise</span>
+          <h2>Faire Preise, monatlich kündbar.</h2>
+          <p class="muted">Einmalige Einrichtung, danach ein fester Monatspreis. Wartung, Updates und Support sind immer inklusive, ohne versteckte Gebühren.</p>
+        </div>
+        <div class="pilot reveal">
+          <div><strong>Für die ersten 10 Salons in der Region: 2 Monate kostenlos.</strong>Ohne Einrichtungsgebühr, endet automatisch, kein Risiko. Danach gilt der Gründerpreis, 12 Monate garantiert. Danach: Erfolgs-Garantie für jeden neuen Kunden.</div>
+          <a class="btn" href="#kontakt">Platz sichern</a>
+        </div>
+        <div class="plans">
+          <div class="plan reveal">
+            <h3>Basis</h3><p class="price">69 € <small>/ Monat</small></p><p class="was">statt <s>89 €</s> · Gründerpreis</p><p class="setup">Einrichtung einmalig 249 € · 120 Minuten inklusive</p>
+            <ul><li>Nimmt rund um die Uhr ab</li><li>Öffnungszeiten, Preise, Fragen</li><li>Terminwunsch als Pop-up und E-Mail, Sie tragen ein</li><li>Rückrufbitte und Team-Ruf</li><li class="no">Automatisch im Kalender buchen</li></ul>
+            <a class="btn btn-ghost" href="#kontakt">Anfragen</a>
+          </div>
+          <div class="plan best reveal">
+            <h3>Profi</h3><p class="price">129 € <small>/ Monat</small></p><p class="was">statt <s>179 €</s> · Gründerpreis</p><p class="setup">Einrichtung einmalig 449 € · 400 Minuten inklusive</p>
+            <ul><li>Alles aus Basis</li><li><strong>Bucht, verschiebt und sagt ab, direkt im Kalender</strong></li><li>Kalender mit Team, Pausen und Urlaub</li><li>Stammkunden-Erkennung, E-Mail-Bestätigung</li><li>Monatlicher Bericht</li></ul>
+            <a class="btn btn-primary" href="#kontakt">Kostenlos testen</a>
+          </div>
+          <div class="plan reveal">
+            <h3>Premium</h3><p class="price">229 € <small>/ Monat</small></p><p class="was">statt <s>319 €</s> · Gründerpreis</p><p class="setup">Einrichtung einmalig 890 € · 700 Minuten inklusive</p>
+            <ul><li>Alles aus Profi</li><li>Team-App fürs Handy</li><li>Ausfall im Team: umbuchen und Kunden informieren</li><li>Direkte Weiterleitung aufs Handy im Laden</li><li>200 SMS-Erinnerungen im Monat <span class="soon">bald</span></li><li>Persönliche Betreuung, bevorzugter Support</li></ul>
+            <p class="setup">Viele Anrufe? <strong>Premium Plus</strong> mit 1.000 Minuten: 299 € statt <s>399 €</s> (Gründerpreis)</p>
+            <a class="btn btn-ghost" href="#kontakt">Anfragen</a>
+          </div>
+        </div>
+
+        <div class="extras reveal">
+          <h3>Nur das, was Sie brauchen: einzeln dazubuchbar</h3>
+          <p class="muted">Für Basis und Profi, monatlich kündbar.</p>
+          <div class="extra-grid">
+            <div><strong>Team-App</strong><span>Mitarbeiter sehen ihre Termine auf dem Handy</span><b>+19 €</b></div>
+            <div><strong>Ausfall-Management</strong><span>Bei Krankheit umbuchen und Kunden informieren</span><b>+29 €</b></div>
+            <div><strong>Online-Buchung</strong><span>Buchungsfenster für Ihre eigene Webseite</span><b>+19 €</b></div>
+            <div><strong>Zweite Sprache</strong><span>z. B. Englisch oder Türkisch <span class="soon">bald</span></span><b>+19 €</b></div>
+            <div><strong>SMS-Erinnerung</strong><span>200 SMS am Vortag, weniger Nichterscheinen <span class="soon">bald</span></span><b>+29 €</b></div>
+            <div><strong>+200 Minuten</strong><span>für Basis und Profi mit vielen Anrufen</span><b>+39 €</b></div>
+          </div>
+        </div>
+
+        <div class="perks reveal">
+          <div><strong>Jährlich zahlen:</strong> 2 Monate geschenkt und Einrichtung gratis.</div>
+          <div><strong>Mehrere Standorte:</strong> jeder weitere Salon 30 % günstiger.</div>
+          <div><strong>Gründerpreis:</strong> nur für die ersten 10 Salons, 12 Monate garantiert. Danach gilt der normale Preis, wir sagen rechtzeitig vorher Bescheid.</div>
+          <div><strong>Erfolgs-Garantie:</strong> Bucht Lena im ersten Monat weniger als 5 Termine, zahlen Sie den ersten Monat nicht.</div>
+          <div><strong>Nie besetzt:</strong> Lena nimmt mehrere Anrufe gleichzeitig an, kein Kunde hört ein Besetztzeichen.</div>
+          <div><strong>Empfehlen lohnt sich:</strong> Sie und der empfohlene Betrieb bekommen je einen Monat geschenkt.</div>
+        </div>
+        <p class="tax">Alle Preise monatlich, ohne Umsatzsteuer (Kleinunternehmer nach § 19 UStG). Weitere Minuten 0,15–0,25 € je nach Tarif. Andere Minutenzahl? Wir machen Ihnen ein individuelles Angebot. Angebot nur für Unternehmen.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="eyebrow">Datenschutz und Recht</span><h2>Sauber aufgesetzt.</h2></div>
+        <div class="trust">
+          <div class="card reveal"><strong>KI-Hinweis</strong><p class="muted">Anrufer hören zu Beginn, dass sie mit einer KI sprechen.</p></div>
+          <div class="card reveal"><strong>Keine Tonaufnahme</strong><p class="muted">Gespräche werden nur als Text protokolliert und nach 30 Tagen gelöscht.</p></div>
+          <div class="card reveal"><strong>Vertrag zur Auftragsverarbeitung</strong><p class="muted">Bekommen Sie von uns, ebenso eine Vorlage für Ihre Datenschutzerklärung.</p></div>
+          <div class="card reveal"><strong>Weniger Daten fürs Team</strong><p class="muted">Mitarbeiter sehen keine Telefonnummern Ihrer Kunden.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fragen">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="eyebrow">Häufige Fragen</span><h2>Gut zu wissen.</h2></div>
+        <div class="faq">
+          <details class="reveal"><summary>Merken meine Kunden, dass es eine KI ist?</summary><p>Ja, Televano sagt es gleich zu Beginn. Das ist ehrlich und rechtlich vorgeschrieben. Danach führt er das Gespräch natürlich und kurz.</p></details>
+          <details class="reveal"><summary>Muss ich meine Telefonnummer ändern?</summary><p>Nein. Sie schalten nur eine Rufumleitung ein, zum Beispiel „wenn nach 20 Sekunden niemand abnimmt“. Wer im Laden Zeit hat, nimmt weiter selbst ab.</p></details>
+          <details class="reveal"><summary>Was passiert, wenn die KI etwas nicht weiß?</summary><p>Sie erfindet nichts. Sie nimmt eine Rückrufbitte auf oder ruft Ihr Team per Pop-up mit Piepton.</p></details>
+          <details class="reveal"><summary>Was, wenn die Technik einmal ausfällt?</summary><p>Dann klingelt Ihr Telefon einfach wie früher, denn die Umleitung greift nur, wenn niemand abnimmt.</p></details>
+          <details class="reveal"><summary>Wie lange bin ich gebunden?</summary><p>Gar nicht. Die Testphase endet automatisch, danach ist jeder Tarif monatlich kündbar. Wer jährlich zahlt, bekommt 2 Monate geschenkt.</p></details>
+          <details class="reveal"><summary>Gibt es eine Wartungsgebühr oder versteckte Kosten?</summary><p>Nein. Wartung, Updates und Support sind im Monatspreis enthalten. Extra kosten nur Optionen, die Sie selbst dazubuchen, und Minuten über Ihr Paket hinaus.</p></details>
+          <details class="reveal"><summary>Für welche Betriebe ist Televano gedacht?</summary><p>Für Friseure, Barbershops, Kosmetik-, Nagel- und Wimpernstudios und ähnliche Betriebe mit Terminen. Neu: auch für Restaurants, Pizzerien und Imbisse. Für Arztpraxen bieten wir ihn derzeit nicht an.</p></details>
+          <details class="reveal"><summary>Geht das auch für Restaurants und Imbisse?</summary><p>Ja. Televano reserviert Tische (immer den passenden für die Personenzahl) und nimmt Bestellungen zur Abholung auf: nur Gerichte von Ihrer Karte, mit Größen und Extras, und er liest die Bestellung vor dem Abschicken komplett vor. Die Küche sieht jede Bestellung sofort auf einem Tablet, mit Ton, und stellt die Wartezeit selbst ein. Ohne Provision pro Bestellung, zu denselben Tarifen. Aktuell als kostenloser Pilot für die ersten Betriebe.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="kontakt">
+      <div class="wrap contact">
+        <div class="reveal">
+          <span class="eyebrow">Kostenlos testen</span>
+          <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 12px">Ich zeige es Ihnen in 10 Minuten.</h2>
+          <p class="muted">Rufen Sie mich an, dann komme ich gern auf einen Kaffee vorbei und richte Televano für Sie ein. Die ersten zwei Monate sind kostenlos.</p>
+        </div>
+        <div class="contact-card reveal">
+          <a class="row" href="tel:+4915259139299"><span class="ico">📞</span><span>+49 152 59139299<small>Niklas Habermann, Kleinsendelbach</small></span></a>
+          <a class="row" id="mailRow" hidden><span class="ico">✉️</span><span id="mailText"><small>E-Mail</small></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Televano · Niklas Habermann</span>
+      <nav><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
