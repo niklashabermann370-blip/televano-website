@@ -1,7 +1,7 @@
 // Televano Produktseite: Beispielgespräch als Animation, Einblenden beim Scrollen, Hell/Dunkel.
 (() => {
   // Kontakt-E-Mail (erscheint im Kontaktbereich der Seite).
-  const CONTACT_EMAIL = 'televano@proton.me';
+  const CONTACT_EMAIL = '';
 
   const $ = (s) => document.querySelector(s);
   const root = document.documentElement;
@@ -20,6 +20,22 @@
     $('#mailRow').hidden = false;
     $('#mailRow').href = `mailto:${CONTACT_EMAIL}`;
     $('#mailText').innerHTML = `${CONTACT_EMAIL}<small>E-Mail</small>`;
+  }
+
+  // Verlust-Rechner
+  const calc = $('#iCalls');
+  if (calc) {
+    const fmt = (n) => Math.round(n).toLocaleString('de-DE') + ' €';
+    const upd = () => {
+      const c = +$('#iCalls').value, r = +$('#iRate').value, p = +$('#iPrice').value;
+      $('#cCalls').textContent = c; $('#cRate').textContent = r + ' %'; $('#cPrice').textContent = p + ' €';
+      const lost = c * 4.33 * (r / 100) * p;
+      $('#cLost').textContent = fmt(lost);
+      const terms = Math.ceil(129 / p);
+      $('#cNote').textContent = `Schon ${terms} zusätzliche Termine im Monat bezahlen den Profi-Tarif. Beispielrechnung, keine Garantie.`;
+    };
+    ['#iCalls', '#iRate', '#iPrice'].forEach((id) => $(id).addEventListener('input', upd));
+    upd();
   }
 
   // Einblenden beim Scrollen

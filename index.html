@@ -17,6 +17,7 @@
       <nav class="nav-links" aria-label="Seite">
         <a href="#so-gehts">So geht's</a>
         <a href="#funktionen">Funktionen</a>
+        <a href="#rechner">Rechner</a>
         <a href="#preise">Preise</a>
         <a href="#fragen">Fragen</a>
         <button class="icon-btn" id="theme" type="button" aria-label="Hell oder dunkel"></button>
@@ -37,6 +38,7 @@
             <a class="btn btn-ghost" href="#so-gehts">So funktioniert's</a>
           </div>
           <div class="proof"><span>Ihre Nummer bleibt</span><span>monatlich kündbar</span><span>keine Tonaufnahme</span></div>
+          <p class="for-whom">Für Friseure · Barbershops · Kosmetik · Nagelstudios · Wimpern &amp; Brauen · Massage · Hundesalons</p>
         </div>
         <div class="phone" aria-label="Beispielgespräch">
           <div class="phone-screen">
@@ -68,7 +70,27 @@
       </div>
     </section>
 
-    <section id="so-gehts">
+    <section id="rechner">
+      <div class="wrap calc-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kurz nachgerechnet</span>
+          <h2>Was kosten Sie verpasste Anrufe?</h2>
+          <p class="muted">Schieben Sie die Regler auf Ihre Werte. Die Rechnung bleibt in Ihrem Browser.</p>
+        </div>
+        <div class="calc card reveal">
+          <label>Verpasste Anrufe pro Woche <output id="cCalls">5</output><input id="iCalls" type="range" min="1" max="40" value="5"></label>
+          <label>Davon hätten gebucht <output id="cRate">50 %</output><input id="iRate" type="range" min="10" max="100" step="10" value="50"></label>
+          <label>Umsatz pro Termin <output id="cPrice">40 €</output><input id="iPrice" type="range" min="15" max="150" step="5" value="40"></label>
+          <div class="calc-out">
+            <div><small>Entgangener Umsatz pro Monat</small><strong id="cLost">430 €</strong></div>
+            <div><small>Televano Profi (Gründerpreis)</small><strong>129 €</strong></div>
+          </div>
+          <p class="muted calc-note" id="cNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="so-gehts">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">In 3 Schritten</span>
@@ -83,7 +105,7 @@
       </div>
     </section>
 
-    <section class="alt" id="funktionen">
+    <section id="funktionen">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Funktionen</span>
@@ -100,7 +122,7 @@
       </div>
     </section>
 
-    <section id="preise">
+    <section class="alt" id="preise">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="eyebrow">Preise</span>
@@ -148,14 +170,14 @@
           <div><strong>Mehrere Standorte:</strong> jeder weitere Salon 30 % günstiger.</div>
           <div><strong>Gründerpreis:</strong> nur für die ersten 10 Salons, 12 Monate garantiert. Danach gilt der normale Preis, wir sagen rechtzeitig vorher Bescheid.</div>
           <div><strong>Erfolgs-Garantie:</strong> Bucht Lena im ersten Monat weniger als 5 Termine, zahlen Sie den ersten Monat nicht.</div>
-          <div><strong>Nie besetzt:</strong> Lena nimmt mehrere Anrufe gleichzeitig an, kein Kunde hört ein Besetztzeichen.</div>
+          <div><strong>Mehrere Anrufe gleichzeitig:</strong> Lena nimmt auch parallel an, wenn mehrere Kunden zur selben Zeit anrufen.</div>
           <div><strong>Empfehlen lohnt sich:</strong> Sie und der empfohlene Betrieb bekommen je einen Monat geschenkt.</div>
         </div>
         <p class="tax">Alle Preise monatlich, ohne Umsatzsteuer (Kleinunternehmer nach § 19 UStG). Weitere Minuten 0,15–0,25 € je nach Tarif. Andere Minutenzahl? Wir machen Ihnen ein individuelles Angebot. Angebot nur für Unternehmen.</p>
       </div>
     </section>
 
-    <section class="alt">
+    <section>
       <div class="wrap">
         <div class="section-head reveal"><span class="eyebrow">Datenschutz und Recht</span><h2>Sauber aufgesetzt.</h2></div>
         <div class="trust">
@@ -163,6 +185,17 @@
           <div class="card reveal"><strong>Keine Tonaufnahme</strong><p class="muted">Gespräche werden nur als Text protokolliert und nach 30 Tagen gelöscht.</p></div>
           <div class="card reveal"><strong>Vertrag zur Auftragsverarbeitung</strong><p class="muted">Bekommen Sie von uns, ebenso eine Vorlage für Ihre Datenschutzerklärung.</p></div>
           <div class="card reveal"><strong>Weniger Daten fürs Team</strong><p class="muted">Mitarbeiter sehen keine Telefonnummern Ihrer Kunden.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="support">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="eyebrow">Betreuung</span><h2>Lena arbeitet rund um die Uhr. Und wir passen auf.</h2></div>
+        <div class="pain">
+          <div class="card reveal"><div class="ico">🌙</div><h3>24/7 erreichbar</h3><p>Ihre Kunden erreichen Lena auch abends, sonntags und an Feiertagen.</p></div>
+          <div class="card reveal"><div class="ico">🛰️</div><h3>Automatische Überwachung</h3><p>Die Technik wird rund um die Uhr geprüft. Bei einer Störung werden wir sofort benachrichtigt.</p></div>
+          <div class="card reveal"><div class="ico">🤝</div><h3>Persönlicher Ansprechpartner</h3><p>Einrichtung vor Ort, Hilfe per E-Mail an support@televano.de, Antwort werktags innerhalb von 24 Stunden.</p></div>
         </div>
       </div>
     </section>
@@ -177,8 +210,8 @@
           <details class="reveal"><summary>Was, wenn die Technik einmal ausfällt?</summary><p>Dann klingelt Ihr Telefon einfach wie früher, denn die Umleitung greift nur, wenn niemand abnimmt.</p></details>
           <details class="reveal"><summary>Wie lange bin ich gebunden?</summary><p>Gar nicht. Die Testphase endet automatisch, danach ist jeder Tarif monatlich kündbar. Wer jährlich zahlt, bekommt 2 Monate geschenkt.</p></details>
           <details class="reveal"><summary>Gibt es eine Wartungsgebühr oder versteckte Kosten?</summary><p>Nein. Wartung, Updates und Support sind im Monatspreis enthalten. Extra kosten nur Optionen, die Sie selbst dazubuchen, und Minuten über Ihr Paket hinaus.</p></details>
-          <details class="reveal"><summary>Für welche Betriebe ist Televano gedacht?</summary><p>Für Friseure, Barbershops, Kosmetik-, Nagel- und Wimpernstudios und ähnliche Betriebe mit Terminen. Neu: auch für Restaurants, Pizzerien und Imbisse. Für Arztpraxen bieten wir ihn derzeit nicht an.</p></details>
-          <details class="reveal"><summary>Geht das auch für Restaurants und Imbisse?</summary><p>Ja. Televano reserviert Tische (immer den passenden für die Personenzahl) und nimmt Bestellungen zur Abholung auf: nur Gerichte von Ihrer Karte, mit Größen und Extras, und er liest die Bestellung vor dem Abschicken komplett vor. Die Küche sieht jede Bestellung sofort auf einem Tablet, mit Ton, und stellt die Wartezeit selbst ein. Ohne Provision pro Bestellung, zu denselben Tarifen. Aktuell als kostenloser Pilot für die ersten Betriebe.</p></details>
+          <details class="reveal"><summary>Wie erreiche ich Hilfe, wenn etwas nicht klappt?</summary><p>Per E-Mail an support@televano.de, Antwort werktags innerhalb von 24 Stunden. Die Technik wird rund um die Uhr automatisch überwacht. Und Sie bekommen eine Notfall-Karte: Rufumleitung ausschalten, dann klingelt Ihr Telefon sofort wieder ganz normal.</p></details>
+          <details class="reveal"><summary>Für welche Betriebe ist Televano gedacht?</summary><p>Für Friseure, Barbershops, Kosmetik-, Nagel- und Wimpernstudios und ähnliche Betriebe mit Terminen, zum Beispiel auch Massage- und Hundesalons. Für Arztpraxen bieten wir ihn derzeit nicht an.</p></details>
         </div>
       </div>
     </section>
@@ -188,11 +221,12 @@
         <div class="reveal">
           <span class="eyebrow">Kostenlos testen</span>
           <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:10px 0 12px">Ich zeige es Ihnen in 10 Minuten.</h2>
-          <p class="muted">Rufen Sie mich an, dann komme ich gern auf einen Kaffee vorbei und richte Televano für Sie ein. Die ersten zwei Monate sind kostenlos.</p>
+          <p class="muted">Schreiben Sie mir kurz, dann komme ich gern auf einen Kaffee vorbei und richte Televano für Sie ein. Die ersten zwei Monate sind kostenlos.</p>
         </div>
         <div class="contact-card reveal">
-          <a class="row" href="tel:+4915259139299"><span class="ico">📞</span><span>+49 152 59139299<small>Niklas Habermann, Kleinsendelbach</small></span></a>
-          <a class="row" id="mailRow" hidden><span class="ico">✉️</span><span id="mailText"><small>E-Mail</small></span></a>
+          <a class="row" href="mailto:info@televano.de?subject=Televano%20kostenlos%20testen&amp;body=Salon%3A%20%0AOrt%3A%20%0ATelefon%20f%C3%BCr%20R%C3%BCckruf%3A%20%0AWann%20passt%20ein%20kurzer%20Besuch%3F%20"><span class="ico">✉️</span><span>Kostenlos testen anfragen<small>info@televano.de · Antwort werktags innerhalb von 24 Stunden</small></span></a>
+          <a class="row" id="mailRow" hidden><span class="ico">💬</span><span id="mailText"><small>E-Mail</small></span></a>
+          <div class="row static"><span class="ico">📍</span><span>Persönlich vor Ort<small>Für Salons in Franken komme ich zur Einrichtung vorbei</small></span></div>
         </div>
       </div>
     </section>
